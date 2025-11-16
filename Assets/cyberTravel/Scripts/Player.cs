@@ -18,7 +18,7 @@ public class Player : MonoBehaviour
     [Header("Collision Details")]
     [SerializeField] private float groundCheckDistance;
     [SerializeField] private bool IsGrounded;
-    private LayerMask WhatIsGround;
+    [SerializeField] private LayerMask whatIsGround;
 
 
     private void Awake()
@@ -67,10 +67,10 @@ public class Player : MonoBehaviour
     private void HandleCollision()
 
     {
-        IsGrounded = Physics2D.Raycast(transform.position, Vector2.down, groundCheckDistance,WhatIsGround);
+        IsGrounded = Physics2D.Raycast(transform.position, Vector2.down, groundCheckDistance,whatIsGround);
     }
 
-
+     
     private void HandleFlip()
     {
         if (rb.linearVelocity.x > 0 && facingLeft == true)
@@ -82,7 +82,7 @@ public class Player : MonoBehaviour
 
     private void Jump()
     {
-        
+        if(IsGrounded)
             rb.linearVelocity = new Vector2(rb.linearVelocityX, jumpForce);
     }
 

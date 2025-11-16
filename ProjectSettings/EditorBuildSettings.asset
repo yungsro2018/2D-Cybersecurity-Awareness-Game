@@ -26,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/cyberTravel/Scenes/Level 5.unity
     guid: e9181d273d105df419a9817679ef8a9b
+  - enabled: 1
+    path: Assets/cyberTravel/Scenes/L5/Level 5 Deluxe.unity
+    guid: 1de48f03ef0fd224d8a38d14a38e994a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

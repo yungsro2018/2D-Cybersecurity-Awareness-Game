@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f4a308dae7ffd048a8b0eb8d5ae4a02, type: 3}
   m_Name: TouristGuide
   m_EditorClassIdentifier: Assembly-CSharp::DialogueCharacter
-  characterPhoto: {fileID: 0}
+  characterPhoto: {fileID: 8636321704452221996, guid: 70d812ffafefc8f4d8c11c92ceb89348, type: 3}
   characterName: TouristGuide
