@@ -42,14 +42,14 @@ TagManager:
   - name: Background
     uniqueID: 3399862993
     locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
   - name: TouristGuide
     uniqueID: 3207187123
     locked: 0
   - name: Player
     uniqueID: 1537352323
-    locked: 0
-  - name: Default
-    uniqueID: 0
     locked: 0
   m_RenderingLayers:
   - Default

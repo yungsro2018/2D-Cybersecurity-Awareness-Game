@@ -253,7 +253,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -895104303
-  m_SortingLayer: -3
+  m_SortingLayer: -1
   m_SortingOrder: -10
   m_Sprite: {fileID: -7818408822427986452, guid: a85db9a76a408ee4fba71f50e9331420, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -725,7 +725,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3906070792008048077, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
       propertyPath: m_SortingLayer
-      value: -2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3906070792008048077, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
       propertyPath: m_SortingOrder
@@ -739,6 +739,97 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[0].sentence
+      value: 'Hello cyberTraveler, welcome to the Namib Desert. You are visiting
+        the oldest desert in the world which has beautiful plants like the Welwitchia
+        and animals like the Oryx. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[1].sentence
+      value: Here is where you learn about  Multi-Factor Authentication.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[2].sentence
+      value: Multi-Factor Authentication (MFA), is a way to keep your accounts super
+        safe by using more than one way to prove it's really you.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[3].sentence
+      value: For example, a code sent to your phone, your  fingerprint, a face scan
+        of your face or special code sent to you called an OTP (One Time Pin).
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].sentence
+      value: Think of MFA as having a lock with a chain with code, only you know
+        what it is.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentence
+      value: Multi - Factor Authentication prevents unwanted access and strong protection.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].sentence
+      value: MFA is very important because if a hacker gets one key to your lock,
+        they can't get the second key, your chain code, because only you know it!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].sentence
+      value: Alright, that was Multi-Factor authentication. lets go test what you
+        learned at the quiz to move to our next adventure!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[0].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 78cf502f2b4af7643a137aaa596a5157, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[1].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f66913119fa353b4bb7987e848b69a91, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[2].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: faf069bc4b1ccd84d8013293b37f54bf, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[3].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 28f0918551e6a5d4b8f8e076a7a3595e, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 1d7c8a338c6fbc54a81173b201c198a9, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 6a412f17b35694a46af0411a88a63bff, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 2fac159856f05c34c95083545a953e5f, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: cea90833ec857244983647d2d3634ec9, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

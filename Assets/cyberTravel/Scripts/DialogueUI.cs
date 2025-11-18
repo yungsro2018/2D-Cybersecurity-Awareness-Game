@@ -48,7 +48,7 @@ public class DialogueUI : MonoBehaviour
     [SerializeField] private float textAnimationSpeed = 0.5f;
 
     [Header("Next sentence input")]
-    public KeyCode actionInput = KeyCode.Space;
+    public KeyCode actionInput = KeyCode.KeypadEnter;
 
     private void Update()
     {

@@ -395,7 +395,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -895104303
-  m_SortingLayer: -3
+  m_SortingLayer: -1
   m_SortingOrder: -10
   m_Sprite: {fileID: -8707918151842442661, guid: b2dee4957dce9d2489dd3a1a58fec772, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -739,6 +739,139 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[0].sentence
+      value: Welcome to the coast! The Skeleton coast. One of the most unique tourist
+        attractions in Namibia. Its home to ancient shipwrecks and skeletons from
+        the people of the 1900s.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[1].sentence
+      value: Your lesson here is on Internet Safety.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[2].sentence
+      value: Internet Safety means protecting yourself online by being careful about
+        what you click, where you go, and who you trust.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[3].sentence
+      value: Avoiding fake websites is important because websites pretend to be real
+        but are made to steal your information or trick you.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].sentence
+      value: examples of this are faceboook.com instead of facebook.com or, g00gle.net
+        instead of google.com
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentence
+      value: A second example the difference between HTTP and HTTPS. A website having
+        HTTP could be fake and not protected. But a website having HTTPS is secured
+        and protected.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].sentence
+      value: 'A third example would be Ads and Promotions. Many ads online are harmless,
+        but some are fake or dangerous. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].sentence
+      value: "Suspicious ads and promotions always say something, \u201CYou just
+        won a new iPhone!\u201D.  \u201CClick here to claim your prize!\u201D. \u201CDownload
+        this to boost your game instantly! "
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[8].sentence
+      value: Always be careful and try not to be tricked!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[9].sentence
+      value: That was all about Internet Safety. Lets go to see what you learned
+        at the quiz. Also,something interesting is about to happen...
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[10].sentence
+      value: A second example the difference between HTTP and HTTPS. A website having
+        HTTP could be fake and not protected. But a website having HTTPS is secured
+        and protected.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[0].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3661ebe924add0f469c3f26c3555a35d, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[1].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 1d4b902f03efd624eaa843ca876b88fe, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[2].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 914ac31e7877897409a72f7231ca6eac, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[3].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: d341be09afeaa7144bb52fb027b68e99, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 997bda5eba33df74c8ab9f86949e0121, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 69460e4badcb0484b9c1bb1fd43ed310, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 8fe4496d97992274780b4fbf879347eb, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: c2585e6176d128e4681774942e460e21, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[8].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 4ddcea30697008b4580e0fab3a5ca4a5, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[9].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: ab0b49af8f04c3e418ca4df8949d9355, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[10].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 4ddcea30697008b4580e0fab3a5ca4a5, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[8].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[9].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[10].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

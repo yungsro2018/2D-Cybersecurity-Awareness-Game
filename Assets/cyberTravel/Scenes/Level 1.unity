@@ -834,7 +834,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -895104303
-  m_SortingLayer: -3
+  m_SortingLayer: -1
   m_SortingOrder: -10
   m_Sprite: {fileID: 21300000, guid: 4742f3f9af2ed6c449d11d9296b869b0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1325,6 +1325,119 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.size
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[0].sentence
+      value: 'Welcome cyberTraveler. We are currently at Fish River Canyon, one of
+        the oldest canyons in the world, located in the south of Namibia. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[1].sentence
+      value: Phishing is when someone tries to trick you into giving them information
+        by pretending to be someone you trust.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[2].sentence
+      value: Imagine someone puts on a mask and pretends to be your friend, teacher,
+        or game admin just to make you tell them your password or personal details.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[3].sentence
+      value: They send messages, emails, texts, or links that look real, but they
+        are actually fake.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].sentence
+      value: If you click the link or give them your information, they can steal
+        things like your game account, money, or private information.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentence
+      value: To avoid phishing, do not click strange links in messages or emails.
+        Always look closely at usernames and email addresses.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].sentence
+      value: To protect yourself from phishing, never share your password, not even
+        with friends.  Secondly, check with an adult or someone you trust if something
+        feels not nice
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].sentence
+      value: That was all about Phishing, lets see what you know by answering the
+        quiz.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[8].sentence
+      value: Go to the blue flag to begin.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[0].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 7810cc4de771c7d428195d96a4d0184d, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[1].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 8d82cf18aecf13d4a975fbb59f925183, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[2].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 86efa9785c3b21c4ba706f2c93885688, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[3].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 96f82a7ad9577e8459ef99b1899219d2, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: d4fc317961efd404ea736458dc8fa357, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 268935d9bb9870c4b9a0274ce0f18d4b, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 51a11d74b7b03694f9ce6f6475bb60d1, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: da1cb8e506cd98a43b94e2f32814a61c, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[8].sentenceSound
+      value: 
+      objectReference: {fileID: 8300000, guid: de937bd6a255ddb4196b4be36fafa48c, type: 3}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[4].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[6].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[7].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[8].dialogueCharacter
+      value: 
+      objectReference: {fileID: 11400000, guid: e8148ee1c616e9048a46e012682f3518, type: 2}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentenceEvent.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
+      propertyPath: sentences.Array.data[5].sentenceEvent.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1341,6 +1454,10 @@ PrefabInstance:
     - target: {fileID: 1029763111357781537, guid: 586159299b38b0b49a5aad51db22dd1f, type: 3}
       propertyPath: m_Name
       value: Dialogue UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 2122031140751285381, guid: 586159299b38b0b49a5aad51db22dd1f, type: 3}
+      propertyPath: actionInput
+      value: 271
       objectReference: {fileID: 0}
     - target: {fileID: 4901147679029313200, guid: 586159299b38b0b49a5aad51db22dd1f, type: 3}
       propertyPath: m_Pivot.x
