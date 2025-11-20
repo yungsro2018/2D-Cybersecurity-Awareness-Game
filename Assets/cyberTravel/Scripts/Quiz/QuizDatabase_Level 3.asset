@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e268e8095d27f8044a89433bc3958761, type: 3}
+  m_Name: QuizDatabase_Level 3
+  m_EditorClassIdentifier: Assembly-CSharp::QuizDatabase
+  questions:
+  - questionText: What is Phishing?
+    answers:
+    - 'Swimming '
+    - Someone trying to trick you
+    - catching fish
+    - looking for something
+    correctAnswerIndex: 1
+  - questionText: Who would want to do phishing attack to you?
+    answers:
+    - Cyber Attacker
+    - A friend
+    - Cat
+    - Sibling
+    correctAnswerIndex: 0
+  - questionText: In what way can phishing attack happen?
+    answers:
+    - Going shopping
+    - 'Email '
+    - Watching TV
+    - Playing with friends
+    correctAnswerIndex: 1
+  - questionText: Are phishing emails real?
+    answers:
+    - Yes
+    - Not Sure
+    - No
+    - Maybe
+    correctAnswerIndex: 0
+  - questionText: An unknown number asks you to send money. What do you do?
+    answers:
+    - Block the number
+    - Send them money
+    - Talk to them
+    - Ask to be friends
+    correctAnswerIndex: 0
+  - questionText: If you click a phishing link what could happen?
+    answers:
+    - Win Money
+    - personal Information getting stolen
+    - Meet new friends
+    - Enter a competition
+    correctAnswerIndex: 0
+  - questionText: How do you avoid phishing online?
+    answers:
+    - Use illegal websites
+    - Respond to strangers online
+    - look at usernames and email addresses
+    - Use a VPN
+    correctAnswerIndex: 0
+  - questionText: Is it okay to share your password with friends?
+    answers:
+    - Yes
+    - Not sure
+    - No
+    - Maybe
+    correctAnswerIndex: 0
+  - questionText: 'Who can be phishing attacked? '
+    answers:
+    - 'No one '
+    - Anyone
+    - Only elders
+    - Me
+    correctAnswerIndex: 0
+  - questionText: "A phishing attacks goal is to\u2026?"
+    answers:
+    - Make friends
+    - Get your information
+    - Attack a fish
+    - 'Give you a gift '
+    correctAnswerIndex: 0

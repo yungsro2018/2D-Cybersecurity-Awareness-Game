@@ -1381,7 +1381,7 @@ PrefabInstance:
     - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
       propertyPath: sentences.Array.data[1].sentenceSound
       value: 
-      objectReference: {fileID: 8300000, guid: 8d82cf18aecf13d4a975fbb59f925183, type: 3}
+      objectReference: {fileID: 8300000, guid: 3609c7788162a834db798d647a800ec1, type: 3}
     - target: {fileID: 7745647674885921734, guid: 306484451cd1349419fe92cbb5ecdd66, type: 3}
       propertyPath: sentences.Array.data[2].sentenceSound
       value: 
