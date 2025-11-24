@@ -27,10 +27,10 @@ MonoBehaviour:
     - Cat
     - Sibling
     correctAnswerIndex: 0
-  - questionText: In what way can phishing attack happen?
+  - questionText: In what way can a phishing attack happen?
     answers:
     - Going shopping
-    - 'Email '
+    - 'By email '
     - Watching TV
     - Playing with friends
     correctAnswerIndex: 1
@@ -40,7 +40,7 @@ MonoBehaviour:
     - Not Sure
     - No
     - Maybe
-    correctAnswerIndex: 0
+    correctAnswerIndex: 3
   - questionText: An unknown number asks you to send money. What do you do?
     answers:
     - Block the number
@@ -54,32 +54,32 @@ MonoBehaviour:
     - personal Information getting stolen
     - Meet new friends
     - Enter a competition
-    correctAnswerIndex: 0
+    correctAnswerIndex: 1
   - questionText: How do you avoid phishing online?
     answers:
     - Use illegal websites
     - Respond to strangers online
-    - look at usernames and email addresses
+    - look at usernames and email addresses when I get a message
     - Use a VPN
-    correctAnswerIndex: 0
+    correctAnswerIndex: 2
   - questionText: Is it okay to share your password with friends?
     answers:
     - Yes
     - Not sure
     - No
     - Maybe
-    correctAnswerIndex: 0
+    correctAnswerIndex: 2
   - questionText: 'Who can be phishing attacked? '
     answers:
     - 'No one '
     - Anyone
     - Only elders
     - Me
-    correctAnswerIndex: 0
+    correctAnswerIndex: 1
   - questionText: "A phishing attacks goal is to\u2026?"
     answers:
     - Make friends
     - Get your information
     - Attack a fish
     - 'Give you a gift '
-    correctAnswerIndex: 0
+    correctAnswerIndex: 1

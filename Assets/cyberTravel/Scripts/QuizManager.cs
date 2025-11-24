@@ -24,6 +24,7 @@ public class QuizManager : MonoBehaviour
 
     void Start()
     {
+
         nextButton.gameObject.SetActive(false);
         continueButton.gameObject.SetActive(false);
         LoadQuestion();

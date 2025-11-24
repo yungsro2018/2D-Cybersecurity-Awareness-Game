@@ -13,73 +13,73 @@ MonoBehaviour:
   m_Name: QuizDatabase_Level 3
   m_EditorClassIdentifier: Assembly-CSharp::QuizDatabase
   questions:
-  - questionText: What is Phishing?
+  - questionText: What is Cyberbullying?
     answers:
-    - 'Swimming '
-    - Someone trying to trick you
-    - catching fish
-    - looking for something
+    - Bullying that happens only in school
+    - When someone plays games online
+    - When someone uses the internet to help others
+    - people who use their devices on the internet to bukky or hurt others
+    correctAnswerIndex: 3
+  - questionText: Where does Cyberbullying happen?
+    answers:
+    - In playgrounds
+    - 'Only during exams '
+    - Online instead of in person
+    - Only in classrooms
+    correctAnswerIndex: 2
+  - questionText: Which of these is a form of Cyberbullying?
+    answers:
+    - Sending kind messages
+    - Posting embarrassing photos or videos of someone without permission
+    - Sharing positive stories
+    - Using only your username
     correctAnswerIndex: 1
-  - questionText: Who would want to do phishing attack to you?
+  - questionText: How can cyberbullying make someone feel?
     answers:
-    - Cyber Attacker
-    - A friend
-    - Cat
-    - Sibling
-    correctAnswerIndex: 0
-  - questionText: In what way can phishing attack happen?
-    answers:
-    - Going shopping
-    - 'Email '
-    - Watching TV
-    - Playing with friends
+    - It makes your look cooler to your friends
+    - Sad, scared, alone, or embarrassed
+    - Nothing at all
+    - Helping someone online
     correctAnswerIndex: 1
-  - questionText: Are phishing emails real?
+  - questionText: What should you NOT do if someone cyberbullies you?
     answers:
-    - Yes
-    - Not Sure
-    - No
-    - Maybe
-    correctAnswerIndex: 0
-  - questionText: An unknown number asks you to send money. What do you do?
+    - Block the person
+    - Respond with mean messages back
+    - Keep evidence
+    - Your nickname
+    correctAnswerIndex: 1
+  - questionText: What is the best thing if you're being cyberbullied?
     answers:
-    - Block the number
-    - Send them money
-    - Talk to them
-    - Ask to be friends
+    - Block the person doing the bullying
+    - Keep it a secret
+    - Delete your device
+    - Bully them back
     correctAnswerIndex: 0
-  - questionText: If you click a phishing link what could happen?
+  - questionText: Why should you take screenshots when being cyberbullied?
     answers:
-    - Win Money
-    - personal Information getting stolen
-    - Meet new friends
-    - Enter a competition
-    correctAnswerIndex: 0
-  - questionText: How do you avoid phishing online?
+    - 'To collect pictures '
+    - To laugh with friends
+    - To have evidence to report to an elder or trusted adult
+    - To keep on hurting you
+    correctAnswerIndex: 2
+  - questionText: Which online places should be used to be positive and caring?
     answers:
-    - Use illegal websites
-    - Respond to strangers online
-    - look at usernames and email addresses
-    - Use a VPN
-    correctAnswerIndex: 0
-  - questionText: Is it okay to share your password with friends?
+    - Only school websites
+    - Only gaming apps
+    - WhatsApp, Instagram, TikTok, and emails
+    - None of them
+    correctAnswerIndex: 2
+  - questionText: Which of these is also cyberbullying?
     answers:
-    - Yes
-    - Not sure
-    - No
-    - Maybe
-    correctAnswerIndex: 0
-  - questionText: 'Who can be phishing attacked? '
+    - 'Sending encouraging messages '
+    - Making fun of someone in group chats
+    - Complimenting someone
+    - Sharing school notes
+    correctAnswerIndex: 1
+  - questionText: What is another way cyberbullying can happen?
     answers:
-    - 'No one '
-    - Anyone
-    - Only elders
-    - Me
-    correctAnswerIndex: 0
-  - questionText: "A phishing attacks goal is to\u2026?"
-    answers:
-    - Make friends
-    - Get your information
-    - Attack a fish
-    - 'Give you a gift '
-    correctAnswerIndex: 0
+    - By playing games with friends
+    - By creating fake accounts to trick or embarrass someone
+    - By joining a study group
+    - By watching videos together
+    correctAnswerIndex: 1

@@ -13,73 +13,75 @@ MonoBehaviour:
   m_Name: QuizDatabase_Level 4
   m_EditorClassIdentifier: Assembly-CSharp::QuizDatabase
   questions:
-  - questionText: What is Phishing?
+  - questionText: What does Internet Safety mean?
     answers:
-    - 'Swimming '
-    - Someone trying to trick you
-    - catching fish
-    - looking for something
-    correctAnswerIndex: 1
-  - questionText: Who would want to do phishing attack to you?
+    - Playing more games
+    - Downloading everything
+    - Protecting yourself online by being careful
+    - Clicking all links
+    correctAnswerIndex: 2
+  - questionText: "What does the \u201CS\u201D in HTTPS mean?"
     answers:
-    - Cyber Attacker
-    - A friend
-    - Cat
-    - Sibling
-    correctAnswerIndex: 0
-  - questionText: In what way can phishing attack happen?
-    answers:
-    - Going shopping
-    - 'Email '
-    - Watching TV
-    - Playing with friends
-    correctAnswerIndex: 1
-  - questionText: Are phishing emails real?
-    answers:
-    - Yes
-    - Not Sure
-    - No
-    - Maybe
-    correctAnswerIndex: 0
-  - questionText: An unknown number asks you to send money. What do you do?
-    answers:
-    - Block the number
-    - Send them money
-    - Talk to them
-    - Ask to be friends
-    correctAnswerIndex: 0
-  - questionText: If you click a phishing link what could happen?
-    answers:
-    - Win Money
-    - personal Information getting stolen
-    - Meet new friends
-    - Enter a competition
-    correctAnswerIndex: 0
-  - questionText: How do you avoid phishing online?
-    answers:
-    - Use illegal websites
-    - Respond to strangers online
-    - look at usernames and email addresses
-    - Use a VPN
-    correctAnswerIndex: 0
-  - questionText: Is it okay to share your password with friends?
-    answers:
-    - Yes
+    - Silly
+    - Secure
+    - Secret
     - Not sure
-    - No
-    - Maybe
-    correctAnswerIndex: 0
-  - questionText: 'Who can be phishing attacked? '
+    correctAnswerIndex: 1
+  - questionText: Which is a fake website example?
     answers:
-    - 'No one '
-    - Anyone
-    - Only elders
-    - Me
-    correctAnswerIndex: 0
-  - questionText: "A phishing attacks goal is to\u2026?"
+    - facebook.com
+    - faceboook.com
+    - google.com
+    - yahoo.com
+    correctAnswerIndex: 1
+  - questionText: Which website is safer to use?
     answers:
-    - Make friends
-    - Get your information
-    - Attack a fish
-    - 'Give you a gift '
+    - One with pop-up ads
+    - One that starts with HTTPS
+    - One with lots of emojis
+    - One that starts with HTTP
     correctAnswerIndex: 0
+  - questionText: Why is it important to avoid fake websites?
+    answers:
+    - They can steal your information or trick you
+    - 'They load slowly '
+    - They have no pictures
+    - They give free gifts
+    correctAnswerIndex: 0
+  - questionText: What is a sign of a suspicious ad?
+    answers:
+    - "A message saying \u201CYou won a new iPhone!\u201D"
+    - A quiet logo
+    - Normal pictures
+    - A calm message
+    correctAnswerIndex: 0
+  - questionText: "What should you do if an ad says \u201CClick here to claim your
+      prize!\u201D?"
+    answers:
+    - Click it fast
+    - Share it with friends
+    - Ignore it because it might be dangerous
+    - Save it for later
+    correctAnswerIndex: 2
+  - questionText: "Why are promotions like \u201CDownload this to boost your game\u201D
+      risky?"
+    answers:
+    - They are slow
+    - They take up space
+    - They can be fake and harmful
+    - They make you tired
+    correctAnswerIndex: 2
+  - questionText: Which of these is a safe choice online?
+    answers:
+    - Clicking random links
+    - Being careful and not getting tricked
+    - Downloading everything you see
+    - Trusting strangers
+    correctAnswerIndex: 1
+  - questionText: What should you always do online?
+    answers:
+    - Believe every message?
+    - Be careful about what you click and who you trust
+    - Share your passwords
+    - Click every pop-up
+    correctAnswerIndex: 1

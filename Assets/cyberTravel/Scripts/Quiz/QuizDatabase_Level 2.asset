@@ -13,73 +13,73 @@ MonoBehaviour:
   m_Name: QuizDatabase_Level 2
   m_EditorClassIdentifier: Assembly-CSharp::QuizDatabase
   questions:
-  - questionText: What is Phishing?
+  - questionText: What is MFA?
     answers:
-    - 'Swimming '
-    - Someone trying to trick you
-    - catching fish
-    - looking for something
+    - 'Malfunction '
+    - Multiple Factor Addition
+    - Multi Factor Authentication
+    - Many Friends Around
+    correctAnswerIndex: 2
+  - questionText: What is Multi Factor Authentication used for?
+    answers:
+    - Storing information
+    - To keep your device very safe
+    - 'Maths '
+    - Solving puzzles
     correctAnswerIndex: 1
-  - questionText: Who would want to do phishing attack to you?
+  - questionText: Which of these is an example of Multi Factor Authentication (MFA)?
     answers:
-    - Cyber Attacker
-    - A friend
-    - Cat
-    - Sibling
-    correctAnswerIndex: 0
-  - questionText: In what way can phishing attack happen?
-    answers:
-    - Going shopping
-    - 'Email '
-    - Watching TV
-    - Playing with friends
+    - Using password + a code sent to your phon
+    - Logging in without any password
+    - Only typing your password
+    - Using only your username
     correctAnswerIndex: 1
-  - questionText: Are phishing emails real?
+  - questionText: Why is Multi Factor Authentication good?
     answers:
-    - Yes
-    - Not Sure
-    - No
-    - Maybe
-    correctAnswerIndex: 0
-  - questionText: An unknown number asks you to send money. What do you do?
+    - It makes your account look cooler
+    - It helps protect your account even if someone knows your password
+    - It gives you free items
+    - It makes your Wi-Fi faster
+    correctAnswerIndex: 1
+  - questionText: "If a hacker has your password, MFA can still protect you because\u2026"
     answers:
-    - Block the number
-    - Send them money
-    - Talk to them
-    - Ask to be friends
+    - They still need your second factor to log in
+    - "They can\u2019t read"
+    - Hackers are afraid of MFA
+    - They still need the second factor to log in
     correctAnswerIndex: 0
-  - questionText: If you click a phishing link what could happen?
+  - questionText: Which one is a very strong second factor used in Multi Factor Authentication?
     answers:
-    - Win Money
-    - personal Information getting stolen
-    - Meet new friends
-    - Enter a competition
-    correctAnswerIndex: 0
-  - questionText: How do you avoid phishing online?
+    - Your birthday
+    - One Time Pin (OTP)
+    - Your home address
+    - Your nickname
+    correctAnswerIndex: 1
+  - questionText: Which of these is NOT a type of MFA?
     answers:
-    - Use illegal websites
-    - Respond to strangers online
-    - look at usernames and email addresses
-    - Use a VPN
-    correctAnswerIndex: 0
-  - questionText: Is it okay to share your password with friends?
+    - Fingerprint
+    - Face scan
+    - Screenshot of your desktop
+    - Code from an app
+    correctAnswerIndex: 3
+  - questionText: Is it okay to share your Multi Factor Authentication with friends?
     answers:
     - Yes
     - Not sure
     - No
     - Maybe
-    correctAnswerIndex: 0
-  - questionText: 'Who can be phishing attacked? '
+    correctAnswerIndex: 2
+  - questionText: When should you use MFA?
     answers:
-    - 'No one '
-    - Anyone
-    - Only elders
-    - Me
-    correctAnswerIndex: 0
-  - questionText: "A phishing attacks goal is to\u2026?"
+    - Only on weekends
+    - On all important accounts like email, school accounts
+    - Only when a friend tells you to
+    - Only for gaming accounts
+    correctAnswerIndex: 1
+  - questionText: What is the Multi Factor Authentication here?
     answers:
-    - Make friends
-    - Get your information
-    - Attack a fish
-    - 'Give you a gift '
-    correctAnswerIndex: 0
+    - Your favorite color
+    - A phone number
+    - "Something that proves it\u2019s really you, like a code or fingerprint"
+    - A random picture
+    correctAnswerIndex: 2
